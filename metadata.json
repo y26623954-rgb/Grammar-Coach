@@ -1,0 +1,5 @@
+{
+  "name": "C1 Grammar Coach",
+  "description": "An adaptive English grammar testing system powered by Gemini 3 Pro with thinking capabilities. It tracks your progress and generates personalized tests based on your history to help you reach C1 proficiency.",
+  "requestFramePermissions": []
+}
